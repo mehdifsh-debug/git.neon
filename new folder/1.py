@@ -1,1 +1,5 @@
-print ("hi")
+
+def hi():
+    print ('hi')
+
+hi()
